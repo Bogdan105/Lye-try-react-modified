@@ -1,0 +1,39 @@
+@keyframes shake {
+    0% {
+        transform: rotate(0deg);
+    }
+    25% {
+        transform: rotate(30deg);
+    }
+    50% {
+        transform: rotate(0deg);
+    }
+    75% {
+        transform: rotate(-30deg);
+    }
+    100% {
+        transform: rotate(0deg);
+    }
+}
+.imgHobby {
+    display: flex;
+    justify-content: center;
+    margin: 80px 0px;
+}
+.imgHobby img {
+    animation: shake ease-in-out 4s infinite;
+}
+.uselessInfo {
+    margin: 50px auto;
+    color: white;
+    font-size: 26px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(5px);
+    border-radius: 12px;
+    padding: 30px;
+    max-width: 800px;
+    margin: 40px auto;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
