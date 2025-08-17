@@ -18,3 +18,31 @@ header a {
     border-radius: 20px;
     transition: all 0.3s ease;
 }
+.weatherMenu {
+    width: 250px;
+    height: 50px;
+    /* border: 1px solid red; */
+    border-radius: 0.5rem;
+    display: flex;
+    align-items: center;
+    background-color: rgba(124, 117, 117, 0.349);
+    backdrop-filter: blur(2px);
+    padding: 0px 10px;
+}
+.weatherMenu p {
+    margin: 0;
+    color: white;
+    font-size: 12px;
+}
+.weatherStats {
+    width: 50%;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+}
+.weatherIMG {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: right;
+}

@@ -1,12 +1,17 @@
 import { Link } from "react-router-dom";
-import styles from './Header.module.css';
+import React from 'react';
+import WeatherWidget from './WeatherWidget';
 
 export default function Header() {
   return (
-    <header>
-      <Link to="/">Главная</Link>
-      <Link to="/about">Обо мне</Link>
-      <Link to="/hobby">Хобби</Link>
-    </header>
+    <main>
+      <header>
+        <Link to="/">Главная</Link>
+        <Link to="/about">Обо мне</Link>
+        <Link to="/hobby">Хобби</Link>
+        <WeatherWidget />
+      </header>
+      
+    </main>
   );
 }

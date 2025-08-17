@@ -43,7 +43,7 @@ export default function Footer() {
             Самообладание,
             Терпеливость,
             и конечно же
-            <span class={styles.personality}>Скромность</span>!
+            <span class={styles.personality}> Скромность</span>!
         </p>
     </div>
     </main>
