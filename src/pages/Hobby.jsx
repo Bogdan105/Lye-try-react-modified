@@ -1,10 +1,11 @@
 import styles from './Hobby.module.css';
+import saxphone from "../IMG/saxphone.png"
 
 export default function Footer() {
   return (
     <main>
     <div class={styles.imgHobby}>
-        <img src="src/IMG/saxphone.png" width="200px"/>
+        <img src={saxphone} width="200px"/>
     </div>
     <div class={styles.uselessInfo}>
         <p>

@@ -1,5 +1,10 @@
 import React, { useState, useEffect } from 'react';
 import styles from './Home.module.css';
+import helloImage from '../IMG/hello-icon.png';
+import banner from '../IMG/banner.jpg';
+import HTMLicon from '../IMG/html-icon.png';
+import CSSicon from '../IMG/css-icon.svg';
+import JSicon from '../IMG/JS-icon.png';
 
 export default function Home() {
 
@@ -25,7 +30,7 @@ export default function Home() {
   return (
     <main>
       <div className={styles.helloWallpeper}>
-        <img src="src/IMG/hello-icon.png" width="200px" />
+        <img src={helloImage} width="200px" />
       </div>
       <div className={styles.cutInfo}>
         <p>
@@ -36,7 +41,7 @@ export default function Home() {
       </div>
       <div className={styles.banner}>
         <img
-          src="https://sun9-66.userapi.com/impg/D7zkikNQ6n1Zk_MonyzBUksaNoxbRNjRqnFw2Q/YQxQh0opNKE.jpg?size=2560x1155&quality=95&sign=38a05e387084bf782ad463d836f2d875&type=album"
+          src={banner}
           width="80%"
         />
       </div>
@@ -49,12 +54,9 @@ export default function Home() {
         </p>
       </div>
       <div className={styles.iconsLanguages}>
-        <img src="https://37175.ru/wp-content/uploads/2023/04/html.png" width="200px" />
-        <img src="https://www.zontecsolutions.com/wp-content/uploads/2019/11/css-3.svg" width="200px" />
-        <img
-          src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Javascript-shield.svg/1452px-Javascript-shield.svg.png"
-          width="200px"
-        />
+        <img src={HTMLicon} width="200px" />
+        <img src={CSSicon} width="200px" />
+        <img src={JSicon} width="200px"/>
       </div>
       <div className={styles.uselessInfo}>
         <p>
